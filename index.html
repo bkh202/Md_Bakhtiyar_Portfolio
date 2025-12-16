@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Bakhtiyar | Full-Stack Java Developer</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/LoadingAnimation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Exo+2:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+        <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="JS/Animation.js"></script>
+</head>
+
+<body>
+    <!-- Minimal Loading Screen -->
+<div class="minimal-loading" id="minimalLoading">
+    <div class="loading-wrapper">
+        <!-- Space-themed Spinner -->
+        <div class="space-spinner">
+            <div class="orbit orbit-1"></div>
+            <div class="orbit orbit-2"></div>
+            <div class="orbit orbit-3"></div>
+            <div class="planet-center">
+                <div class="planet-glow"></div>
+            </div>
+        </div>
+        
+        <!-- Loading Text -->
+        <div class="loading-status">
+            <div class="loading-text">Launching Portfolio</div>
+            <div class="loading-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+        
+        <!-- Progress Indicator -->
+        <div class="minimal-progress">
+            <div class="progress-track"></div>
+            <div class="progress-thumb"></div>
+        </div>
+    </div>
+</div>
+   
+    <!-- Space Background -->
+    <div class="space-background">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+        <div class="shooting-stars"></div>
+        <div class="planet planet-1"></div>
+        <div class="planet planet-2"></div>
+        <div class="comet"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Bakhtiyar</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-code">&lt;/&gt;</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link active">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Home</span>
+                </a>
+                <a href="#profile" class="nav-link">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-text">Profile</span>
+                </a>
+                <a href="#summary" class="nav-link">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">Summary</span>
+                </a>
+                <a href="#projects" class="nav-link">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-text">Projects</span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <span class="nav-icon">⚡</span>
+                    <span class="nav-text">Skills</span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span class="nav-icon">📞</span>
+                    <span class="nav-text">Contact</span>
+                </a>
+            </div>
+            <div class="nav-toggle">
+                <div class="toggle-line"></div>
+                <div class="toggle-line"></div>
+                <div class="toggle-line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">Full-Stack Developer</span>
+                    <div class="badge-pulse"></div>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">Md <span class="highlight-yellow">Bakhtiyar</span></span>
+                    <span class="title-line subtitle">Java & Spring Boot Developer</span>
+                </h1>
+
+                <p class="hero-description">
+                    Building <span class="highlight-red">scalable applications</span> with
+                    <span class="highlight-yellow">Spring Boot</span>,
+                    <span class="highlight-yellow">Hibernate</span>, and
+                    <span class="highlight-yellow">REST APIs</span> for the digital universe.
+                </p>
+
+                <div class="hero-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <span>mdbakhtiyar098@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone contact-icon"></i>
+                        <span>+91 7029368776</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Contact Me</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>View Projects</span>
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+
+                <div class="hero-scroll">
+                    <div class="scroll-indicator">
+                        <div class="scroll-line"></div>
+                        <span>Scroll to Explore</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="code-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">terminal — bash</span>
+                    </div>
+                    <div class="terminal-content">
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">whoami</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">Md_Bakhtiyar — Full-Stack_Java_Dev</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">skills --show</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">Java • Spring Boot • Hibernate • MySQL • REST APIs</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">projects --list</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="output">FitAI • ImageShareHub • More...</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command cursor">█</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section with Picture -->
+    <section class="profile-section" id="profile">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    <span>Profile <span class="highlight-yellow">Overview</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="profile-content">
+                <div class="profile-image-container">
+                    <div class="profile-image-wrapper">
+                        <div class="profile-image">
+                            <!-- Your actual photo here -->
+                            <img src="images/bkhportfolio.jpg" alt="Md Bakhtiyar">
+                            <div class="image-glow"></div>
+                        </div>
+                        <div class="profile-status">
+                            <div class="status-indicator"></div>
+                            <span>Available for opportunities</span>
+                        </div>
+                    </div>
+
+                    <div class="profile-info">
+                        <h3>Md Bakhtiyar</h3>
+                        <p class="profile-title">Full-Stack Java Developer</p>
+
+                        <div class="profile-details">
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Bhopal, Madhya Pradesh, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.Tech (CSE) - RGPV University</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Open to Full-time & Internship Roles</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-about">
+                    <h3>About Me</h3>
+                    <p>
+                        Full-stack Java developer with hands-on experience building web applications using Spring Boot,
+                        Hibernate, JSP, and RESTful APIs. I focus on clean backend architecture, secure authentication,
+                        and efficient database design. Currently pursuing a B.Tech in Computer Science and Engineering,
+                        with practical exposure to AI-integrated features such as real-time recommendations and
+                        intelligent content generation in web applications. Actively seeking backend or full-stack Java
+                        roles where code quality and system design matter.
+                    </p>
+
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Major Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Certifications</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Commitment</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Summary -->
+    <section class="summary-section" id="summary">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    <span>Technical <span class="highlight-yellow">Summary</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <div class="card-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Expertise in building <span class="highlight-red">Spring Boot RESTful APIs</span> for scalable
+                        and efficient web applications with Hibernate ORM and MySQL.</p>
+                    <div class="card-tech">
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">Hibernate</span>
+                        <span class="tech-tag">REST APIs</span>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Integration</h3>
+                    <p>Developed <span class="highlight-red">AI-Integrated FitAI</span> using OpenRouter API and secure
+                        ImageShareHub with authentication systems.</p>
+                    <div class="card-tech">
+                        <span class="tech-tag">OpenRouter API</span>
+                        <span class="tech-tag">AI/ML</span>
+                        <span class="tech-tag">Authentication</span>
+                    </div>
+                </div>
+
+                <div class="summary-card">
+                    <div class="card-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Full Stack Development</h3>
+                    <p>Skilled in Java EE stack including <span class="highlight-red">JSP/Servlets</span>, MySQL,
+                        Microservices, and modern frontend technologies.</p>
+                    <div class="card-tech">
+                        <span class="tech-tag">Java EE</span>
+                        <span class="tech-tag">JSP/Servlets</span>
+                        <span class="tech-tag">Frontend</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    <span>Education <span class="highlight-yellow">Journey</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2022 - 2026</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>B.Tech (Computer Science & Engineering)</h3>
+                        <p class="timeline-subtitle">Rajiv Gandhi Proudyogiki Vishwavidyalaya</p>
+                        <p class="timeline-location">All Saints College of Technology, Bhopal, MP, India</p>
+                        <div class="timeline-grade">
+                            <span class="grade-label">CGPA:</span>
+                            <span class="grade-value">7.51 / 10.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-year">2020 - 2021</div>
+                    <div class="timeline-content">
+                        <div class="timeline-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3>12th / Intermediate</h3>
+                        <p class="timeline-subtitle">WBBSE Board</p>
+                        <p class="timeline-location">Asansol, West Bengal, India</p>
+                        <div class="timeline-grade">
+                            <span class="grade-label">CGPA:</span>
+                            <span class="grade-value">6.43 / 10.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">04</span>
+                    <span>Featured <span class="highlight-yellow">Projects</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: FitAI -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-number">01</div>
+                        <div class="project-logo">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">FitAI – AI-Integrated Fitness Web App</h3>
+                    <p class="project-description">
+                        AI-powered fitness application for BMI tracking, diet plans, and workout guidance using
+                        OpenRouter API.
+                    </p>
+
+                    <div class="project-stats">
+                        <div class="stat">
+                            <i class="fas fa-users"></i>
+                            <span>200+ Daily Recommendations</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-bolt"></i>
+                            <span>30% Faster API Response</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>100+ Secure Accounts</span>
+                        </div>
+                    </div>
+
+                    <div class="project-tech">
+                        <div class="tech-logo" title="Java">
+                            <i class="devicon-java-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="Spring Boot">
+                            <i class="devicon-spring-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="MySQL">
+                            <i class="devicon-mysql-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="JavaScript">
+                            <i class="devicon-javascript-plain colored"></i>
+                        </div>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="https://github.com/bkh202/FitAi" class="project-link">
+                            <span>View Repository</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="videos/DemoAi.mp4" class="project-demo-btn" data-project="fitai">
+                            <span>View Demo</span>
+                            <i class="fas fa-play-circle"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Project 2: ImageShareHub -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-number">02</div>
+                        <div class="project-logo">
+                            <i class="fas fa-images"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">ImageShareHub – Secure Media Storage</h3>
+                    <p class="project-description">
+                        Secure media storage and sharing platform with Hibernate ORM, session authentication, and
+                        optimization.
+                    </p>
+
+                    <div class="project-stats">
+                        <div class="stat">
+                            <i class="fas fa-upload"></i>
+                            <span>500+ Monthly Uploads</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>40% Faster Load Time</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-user-lock"></i>
+                            <span>200+ Private Users</span>
+                        </div>
+                    </div>
+
+                    <div class="project-tech">
+                        <div class="tech-logo" title="Java">
+                            <i class="devicon-java-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="Hibernate">
+                            <i class="devicon-hibernate-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="MySQL">
+                            <i class="devicon-mysql-plain colored"></i>
+                        </div>
+                        <div class="tech-logo" title="JSP">
+                            <i class="devicon-tomcat-line colored"></i>
+                        </div>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="https://github.com/bkh202/ImageShareHub" class="project-link">
+                            <span>View Repository</span>
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="videos/ShareHub.mp4" class="project-demo-btn" data-project="imageshare">
+                            <span>View Demo</span>
+                            <i class="fas fa-play-circle"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Project Demo Modal -->
+        <div class="project-modal" id="projectModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="projectModalTitle">Project Demo</h3>
+                    <button class="modal-close" id="projectModalClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <!-- Demo Content Area -->
+                    <div class="demo-content">
+                        <!-- Image/Video Carousel -->
+                        <div class="demo-carousel" id="demoCarousel">
+                            <div class="carousel-container">
+                                <div class="carousel-slides">
+                                    <!-- Slides will be inserted dynamically -->
+                                </div>
+
+                                <!-- Carousel Controls -->
+                                <button class="carousel-btn prev-btn">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="carousel-btn next-btn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+
+                                <!-- Carousel Indicators -->
+                                <div class="carousel-indicators">
+                                    <!-- Indicators will be inserted dynamically -->
+                                </div>
+                            </div>
+
+                            <!-- Video Player (hidden by default) -->
+                            <div class="video-player" id="videoPlayer">
+                                <div class="video-wrapper">
+                                    <video id="demoVideo" controls>
+                                        Your browser does not support the video tag.
+                                    </video>
+                                    <div class="video-controls">
+                                        <button class="video-control-btn" id="playPauseBtn">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <input type="range" id="progressBar" min="0" max="100" value="0">
+                                        <button class="video-control-btn" id="fullscreenBtn">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project Info -->
+                        <div class="demo-info" id="demoInfo">
+                            <div class="project-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span id="projectDate">Jan 2024 - Present</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-code-branch"></i>
+                                    <span id="projectStatus">Completed</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-user"></i>
+                                    <span id="projectRole">Full Stack Developer</span>
+                                </div>
+                            </div>
+
+                            <div class="project-description-full">
+                                <h4>Project Overview</h4>
+                                <p id="projectOverview">Detailed project description will appear here.</p>
+
+                                <h4>Key Features</h4>
+                                <ul class="feature-list" id="featureList">
+                                    <!-- Features will be inserted dynamically -->
+                                </ul>
+
+                                <h4>Technologies Used</h4>
+                                <div class="tech-stack" id="techStack">
+                                    <!-- Technologies will be inserted dynamically -->
+                                </div>
+                            </div>
+
+                            <div class="demo-actions">
+                                <a href="https://github.com/bkh202" class="demo-action-btn" id="githubBtn"
+                                    target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View Code</span>
+                                </a>
+                                <a href="#" class="demo-action-btn" id="liveBtn" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>Live Preview</span>
+                                </a>
+                                <button class="demo-action-btn" id="toggleViewBtn">
+                                    <i class="fas fa-exchange-alt"></i>
+                                    <span>Switch to Video</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- Skills Section with Logos -->
+    <section class="skills-section" id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">05</span>
+                    <span>Technical <span class="highlight-yellow">Skills</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-categories">
+                <div class="category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Programming Languages
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-java-plain colored"></i>
+                            </div>
+                            <span class="skill-name">Java</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-javascript-plain colored"></i>
+                            </div>
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-html5-plain colored"></i>
+                            </div>
+                            <span class="skill-name">HTML5</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-css3-plain colored"></i>
+                            </div>
+                            <span class="skill-name">CSS3</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-cplusplus-plain colored"></i>
+                            </div>
+                            <span class="skill-name">C++</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <h3 class="category-title">
+                        <i class="fas fa-cogs"></i>
+                        Frameworks & Tools
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-spring-plain colored"></i>
+                            </div>
+                            <span class="skill-name">Spring Boot</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg"
+                                    alt="Hibernate" class="skill-img">
+                            </div>
+                            <span class="skill-name">Hibernate</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 82%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-git-plain colored"></i>
+                            </div>
+                            <span class="skill-name">Git</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <img src="https://www.vectorlogo.zone/logos/apache_maven/apache_maven-icon.svg"
+                                    alt="Maven" class="skill-img">
+                            </div>
+                            <span class="skill-name">Maven</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-postman-plain colored"></i>
+                            </div>
+                            <span class="skill-name">Postman</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category">
+                    <h3 class="category-title">
+                        <i class="fas fa-database"></i>
+                        Database & Other
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-mysql-plain colored"></i>
+                            </div>
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-tomcat-line colored"></i>
+                            </div>
+                            <span class="skill-name">JSP/Servlets</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-intellij-plain colored"></i>
+                            </div>
+                            <span class="skill-name">IntelliJ/Eclipse</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="devicon-vscode-plain colored"></i>
+                            </div>
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <span class="skill-name">REST APIs</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 91%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-logo">
+                                <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="GitHub"
+                                    class="skill-img">
+                            </div>
+                            <span class="skill-name">GitHub</span>
+                            <div class="skill-level">
+                                <div class="level-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Certificates & Languages -->
+    <section class="certs-section">
+        <div class="section-container">
+            <div class="certs-grid">
+                <div class="certs-card">
+                    <h3 class="certs-title">
+                        <i class="fas fa-award"></i>
+                        Certifications
+                    </h3>
+                    <div class="cert-item">
+                        <div class="cert-logo">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h4>SQL – Scalar Academy (2025)</h4>
+                            <p> SQL queries using MySQL</p>
+                            <a href="https://moonshot.scaler.com/s/li/Ii6vgndZo1" class="certificate-link"
+                                data-cert="sql">
+                                <span>View Certificate</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-logo">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h4>Software Engineering – Forage (2025)</h4>
+                            <p>Building RESTful Web Services</p>
+                            <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_8FWNvSPNX2Lf9QHnJ_1749736850573_completion_certificate.pdf"
+                                class="certificate-link" data-cert="forage">
+                                <span>View Certificate</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-logo">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h4>Software Engineering – EA (2024)</h4>
+                            <p>"C++ Game Object" development</p>
+                            <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/j43dGscQHtJJ57N54/a77WE3de8qrxWferQ_j43dGscQHtJJ57N54_8FWNvSPNX2Lf9QHnJ_1749308419780_completion_certificate.pdf"
+                                class="certificate-link" data-cert="ea">
+                                <span>View Certificate</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <div class="languages-card">
+                    <h3 class="lang-title">
+                        <i class="fas fa-language"></i>
+                        Languages
+                    </h3>
+                    <div class="lang-item">
+                        <div class="lang-info">
+                            <span class="lang-name">Hindi</span>
+                            <span class="lang-level">Native</span>
+                        </div>
+                        <div class="lang-progress">
+                            <div class="progress-bar" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="lang-item">
+                        <div class="lang-info">
+                            <span class="lang-name">English</span>
+                            <span class="lang-level">Fluent</span>
+                        </div>
+                        <div class="lang-progress">
+                            <div class="progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Certificate Modal -->
+     <div class="certificate-modal" id="certificateModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="modalTitle">Certificate</h3>
+                    <button class="modal-close" id="modalClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="certificate-preview" id="certificatePreview">
+                        <div class="certificate-placeholder">
+                            <i class="fas fa-certificate"></i>
+                            <h4>Certificate Preview</h4>
+                            <p>Add your certificate image or PDF link here</p>
+                            <p><small>Replace this placeholder with your actual certificate</small></p>
+                            <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_8FWNvSPNX2Lf9QHnJ_1749736850573_completion_certificate.pdf"
+                                target="_blank" id="certificateLink">
+                                <span>Open Certificate</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_8FWNvSPNX2Lf9QHnJ_1749736850573_completion_certificate.pdf"
+                            class="modal-btn primary" id="downloadBtn" download>
+                            <i class="fas fa-download"></i>
+                            <span>Download PDF</span>
+                        </a>
+                        <button class="modal-btn secondary" id="closeModalBtn">
+                            <i class="fas fa-times"></i>
+                            <span>Close</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact" data-scroll-section>
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">06</span>
+                    <span>Get In <span class="highlight-yellow">Touch</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to Collaborate?</h3>
+                    <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat
+                        about technology and space exploration!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>mdbakhtiyar098@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 7029368776</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bhopal, Madhya Pradesh, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Response Time</h4>
+                                <p>Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/md-bakhtiyar-26a3b42b5/" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/bkh202" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/bkh_exe/" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1Gkl-IotqJRZwQ5OjMswWPc-cZh4_Mj7F/view?usp=drivesdk" class="social-link">
+                            <i class="fas fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i> Your Name
+                            </label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required
+                                minlength="2">
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="fas fa-tag"></i> Subject
+                            </label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this regarding?"
+                                required minlength="3">
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment"></i> Your Message
+                            </label>
+                            <textarea id="message" name="message" placeholder="Type your message here..." rows="4"
+                                required minlength="10"></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="optional">
+                                <i class="fas fa-phone"></i> Phone Number (Optional)
+                            </label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="form-footer">
+                            <div class="form-notice">
+                                <i class="fas fa-lock"></i>
+                                <span>Your information is secure and will not be shared</span>
+                            </div>
+                            <button type="submit" class="submit-btn" id="submitBtn">
+                                <span>Launch Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Success/Error Messages -->
+                    <div class="alert-message success" id="successMessage">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Message Sent Successfully!</h4>
+                            <p>Thank you for contacting me. I'll get back to you within 24 hours.</p>
+                        </div>
+                    </div>
+
+                    <div class="alert-message error" id="errorMessage">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div>
+                            <h4>Oops! Something went wrong</h4>
+                            <p id="errorText">Please try again or contact me directly via email.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+       
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <span>Bakhtiyar</span>
+                    <span class="logo-dot">.</span>
+                </div>
+                <p class="footer-tagline">Exploring the digital universe, one line of code at a time.</p>
+
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#profile">Profile</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Md Bakhtiyar. All rights reserved. | Made with <i class="fas fa-heart"
+                            style="color: #ff0000;"></i> and <i class="fas fa-rocket" style="color: #ffcc00;"></i></p>
+                </div>
+            </div>
+        </footer>
+        
+        <script src="JS/scripts.js"></script>
+        <script src="JS/ProjectModal.js"></script>
+        <script src="JS/CertificateModal.js"></script>
+        <script src="JS/Mail.js"></script>
+</body>
+
+</html>
